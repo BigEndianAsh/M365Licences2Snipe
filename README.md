@@ -1,0 +1,1 @@
+# M365Licences2Snipe
